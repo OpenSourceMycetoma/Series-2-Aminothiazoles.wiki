@@ -1,4 +1,6 @@
-The 2-aminothiazoles are a group of compounds that have been identified as a potential family of molecules which could be effective at treating eumycetoma by the Open Source Mycetoma consortium. This series was first identified in a screening of the stasis box - a box of 400 drug like compounds provided by the [Medicines for Malaria Venture (MMV)](https://www.mmv.org/).
+Series 2 is based on the 2-aminothiazoles.
+
+This group of compounds have been identified as a potential family of molecules which could be effective at treating eumycetoma by the Open Source Mycetoma consortium. This series was first identified in a screening of the stasis box - a box of 400 drug like compounds provided by the [Medicines for Malaria Venture (MMV)](https://www.mmv.org/).
 
 The first tests were performed _in vitro_. Those that were active in the _in vitro_ experiments were then tested _in vivo_ in a larva model developed by Wendy van de Sande (@wwjvdsande) and colleagues at the Erasmus University Medical Centre in the Netherlands. In these experiments, the molecules are administered to larva that are infected with Madurella mycetomatis and biologist can measure how effective it is at killing the fungus by observing how long the larva live for.
 
