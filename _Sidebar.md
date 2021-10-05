@@ -2,8 +2,6 @@
 
 [Series 2 Origin](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/Series-2-Origins)
 
-Sources of Data
-
 ### Synthetic Chemistry
 
 Synthesis of Original Hit Compound
@@ -15,3 +13,7 @@ General Synthesis Route
 All Compounds Evaluated To-Date
 
 ### Desirable Compounds
+
+### Sources of Data
+
+[Open Source Mycetoma Master List](https://docs.google.com/spreadsheets/d/1YhK-3i2KwuVabo1GbZSgVjAUbavEICCMKi5v-EhNq80/edit#gid=954203120)
