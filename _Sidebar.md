@@ -1,6 +1,6 @@
 ### Background
 
-Series Origin
+[Series 2 Origin](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/Series-2-Origins)
 
 Sources of Data
 
