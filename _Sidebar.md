@@ -10,7 +10,7 @@ General Synthesis Route
 
 ### Structure-Activity Relationships
 
-All Compounds Evaluated To-Date
+[All Compounds Evaluated To-Date](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/All-Compounds-Evaluated-To-Date)
 
 ### Desirable Compounds
 
