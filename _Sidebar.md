@@ -4,7 +4,7 @@
 
 ### Synthetic Chemistry
 
-Synthesis of Original Hit Compound
+[Synthesis of Original Hit Compound](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/Synthesis-of-Original-Hit-Compound)
 
 General Synthesis Route
 
