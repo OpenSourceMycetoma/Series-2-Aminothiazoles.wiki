@@ -6,7 +6,7 @@
 
 [Synthesis of Original Hit Compound](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/Synthesis-of-Original-Hit-Compound)
 
-General Synthesis Route
+[General Synthesis Route](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/General-Synthesis-Route)
 
 ### Structure-Activity Relationships
 
