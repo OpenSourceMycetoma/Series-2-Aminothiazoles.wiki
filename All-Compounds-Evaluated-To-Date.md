@@ -5,4 +5,4 @@ To date, we have run _in vitro_ testing on the hit compound which was re-synthes
 The results are summarized in the graphic below:
 <img width="1000" src="https://user-images.githubusercontent.com/61669512/138999985-21e461d5-a78b-4c50-9c42-6d5e1a677502.png">
 
-# None of the listed compounds have move forward to _in vivo_ testing.
+# None of the compounds in the above graphic have move forward to _in vivo_ testing as potency is not optimal. 
