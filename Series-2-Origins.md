@@ -8,4 +8,4 @@ The 2-aminothiazole, N-(4-methylpyridin-2-yl)-4-(pyridin-2-yl)thiazol-2-amine (M
 
 <img width="350" src="https://user-images.githubusercontent.com/61669512/135966596-dba464d5-569c-45f8-ad4b-8291a7290124.png">
 
-**Figure 1: The hit 2-aminothiazole (MMV006357, MYOS_00176_00_01)**
+**Figure 1: The Series 2 hit compound (MMV006357, MYOS_00176_00_01)**
