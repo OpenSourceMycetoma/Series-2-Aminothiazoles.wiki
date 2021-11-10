@@ -1,6 +1,6 @@
 ## General synthesis route for the synthesis of 2-aminothiazoles
 
-* By subbing out the red and green molecules you should we should be able to produce a range of final products.
+* By subbing out the red and green molecules we should be able to produce a range of final products.
 * The bromination could be conducted in a number of different ways. For example we have also had success using NBS and _p_-toluenesulfonic acid monohydrate. 
 * For more experimental details check out [issue #6](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/issues/6).
 
