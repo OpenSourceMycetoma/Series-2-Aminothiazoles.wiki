@@ -10,9 +10,9 @@
 
 ### Structure-Activity Relationships
 
-[All Compounds Evaluated To-Date](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/All-Compounds-Evaluated-To-Date)
+[Compounds Evaluated To-Date](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/Compounds-Evaluated-To-Date)
 
-[Compounds Awaiting Evaluation](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/Synthesised-compounds-yet-to-be-evaluated)
+[Compounds Awaiting Evaluation](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/Compounds-Awaiting-Evaluation)
 
 ### Desirable Compounds
 
