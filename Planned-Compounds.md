@@ -1,1 +1,0 @@
-Below are a list of the compounds that have been planned and by who.
