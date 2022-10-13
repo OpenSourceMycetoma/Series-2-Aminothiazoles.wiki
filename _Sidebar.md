@@ -12,6 +12,8 @@
 
 [All Compounds Evaluated To-Date](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/All-Compounds-Evaluated-To-Date)
 
+[Synthesised Compounds Awaiting Evaluation](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/Synthesised-compounds-yet-to-be-evaluated)
+
 ### Desirable Compounds
 
 ### Sources of Data
