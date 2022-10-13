@@ -16,6 +16,8 @@
 
 ### Desirable Compounds
 
+[Compounds Currently Being Synthesised](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/Compounds-Currently-Being-Synthesised)
+
 ### Sources of Data
 
 [Open Source Mycetoma Master List](https://docs.google.com/spreadsheets/d/1YhK-3i2KwuVabo1GbZSgVjAUbavEICCMKi5v-EhNq80/edit#gid=954203120)
