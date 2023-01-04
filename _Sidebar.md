@@ -16,7 +16,7 @@
 
 ### Compounds
 
-[All Compounds Made To-Date]
+[All Compounds Made To-Date](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/All-Compounds-Made-To-Date)
 
 [Compounds Currently Being Synthesised](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/Compounds-Currently-Being-Synthesised)
 
