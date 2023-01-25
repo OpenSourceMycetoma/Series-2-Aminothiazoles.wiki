@@ -22,6 +22,6 @@
 
 ### Sources of Data
 
-[Lab notebooks]
+[Lab notebooks](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/ELNs)
 
 [Open Source Mycetoma Compound Master List](https://docs.google.com/spreadsheets/d/1YhK-3i2KwuVabo1GbZSgVjAUbavEICCMKi5v-EhNq80/edit#gid=954203120)
