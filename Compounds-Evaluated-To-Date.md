@@ -12,8 +12,5 @@ These compounds, 6 in total, were synthesised by high school students as part of
 
 The results are summarised in the graphic below:
 
-**Please note that the MYOS numbers for 3-trifluoro and 4trifluoro are the wrong way around - this will be updated shortly**
+<img width ="800" src="https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/assets/61669512/a9166802-fcfa-4c99-9d92-e49d1347ae8a">
 
-**3-trifluoro should be MYOS_00317_00_01 and 4-trifluoro should be MYOS_00316_00_01**
-
-<img width ="800" src="https://user-images.githubusercontent.com/61669512/203672174-a418943f-276d-477e-9d2d-a5296ba8b709.png">
