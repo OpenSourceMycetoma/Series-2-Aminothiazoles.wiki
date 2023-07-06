@@ -14,3 +14,13 @@ The results are summarised in the graphic below:
 
 <img width ="800" src="https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/assets/61669512/a9166802-fcfa-4c99-9d92-e49d1347ae8a">
 
+## Third round of biological evaluation
+
+In 2022 SSP students at the University of Sydney synthesised 10 compounds. They explored modifications to both sides of the molecule. These result again confirm the need for the 2-pyridyl ring system seen in the first round of testing and that when it is included modification of the other ring system is quite well tolerated with a small increase in percentage growth.
+
+<img width ="800" src="https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/assets/61669512/4655462e-4c43-4035-b049-0d763aa8268a">
+
+<img width ="800" src="https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/assets/61669512/5e4020d8-9e1a-468b-ac5a-6d67b8842aa0">
+
+
+
