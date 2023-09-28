@@ -1,3 +1,11 @@
+### How to use this site 
+
+Target compounds 
+ 
+Compounds in synthesis 
+
+Successfully synthesised compounds 
+
 ### Background
 
 [Series 2 Origin](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/Series-2-Origins)
