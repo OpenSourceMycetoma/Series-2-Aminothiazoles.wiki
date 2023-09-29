@@ -1,6 +1,6 @@
 ### How to use this site 
 
-Target compounds 
+[[Target compounds]] 
  
 Compounds in synthesis 
 
