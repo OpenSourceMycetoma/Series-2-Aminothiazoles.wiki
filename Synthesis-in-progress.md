@@ -16,3 +16,4 @@
 - rough timelines on when you will begin synthesis/when you expect synthesis to be completed 
 - information about who is undertaking the synthesis *e.g. high school students, undergrad students*
 
+5. If you are not able to edit the Wiki yourself, add the tag "Move to Wiki". If you are able to edit the Wiki, simply add your compounds to the [Compounds currently being synthesised](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/Compounds-Currently-Being-Synthesised) page. 
