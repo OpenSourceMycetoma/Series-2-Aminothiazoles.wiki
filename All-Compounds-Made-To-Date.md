@@ -1,4 +1,8 @@
-The structures of all the compounds that have been made so far for Series 2 are shown below
+The structures of all the compounds that have been made so far for Series 2 are shown below.
+
+Summaries of the compounds can be found in the following chemdraw files:
+[Existing bromoketone alterations 5-10-23.zip](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/files/12812505/Existing.bromoketone.alterations.5-10-23.zip)
+
 
 ![image](https://user-images.githubusercontent.com/61669512/210508801-763e8587-bfb3-4b22-b92d-32a59f3dc03e.png)
 ![image](https://user-images.githubusercontent.com/61669512/210508854-7d9893ed-3c14-41bc-a272-c9c3478864fc.png)
