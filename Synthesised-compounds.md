@@ -1,0 +1,20 @@
+1. If you created an issue while your synthesis was in progress, simply modify that issue by changing the title from "Synthesis in progress" to "Synthesised compounds".
+
+2. Remove the label "Synthesis in progress" and instead tag it with the label "Synthesised compounds".
+
+3. Provide some brief details on whether all the attempted compounds were successfully synthesised. If any other new compounds were synthesised, add an image of these compounds and their SMILES or a ChemDraw file. 
+
+4. If you need help with characterisation or purification, tag the issue with the "Research collaborator required" tag. Make sure to include a description of what you need help with (e.g. we can do IR but need help with mass spec and NMR), where you're located and what timeframe is required. 
+
+5. Once you have sent your compounds for testing, add the tag "Sent for testing" and tag Wendy van de Sande or Jingyi Ma using their handles (@wwjvdsande and @MA-Jjingyi). 
+
+6. Upload or copy across the cover page you sent with the compounds. This should include:
+
+- MYOS codes
+- amount provided (in mg)
+- structures
+- molecular weights 
+ 
+
+
+
