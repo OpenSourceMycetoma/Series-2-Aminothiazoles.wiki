@@ -2,9 +2,9 @@
 
 [[Target compounds]] 
  
-Compounds in synthesis 
+[[Synthesis in progress]]
 
-Successfully synthesised compounds 
+[[Synthesised compounds]] 
 
 ### Background
 
