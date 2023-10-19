@@ -4,7 +4,7 @@ Check out our guide on How to use GitHub if you've never made an issue before!
 
 # Sharing compounds you're currently making 
 
-1. Create a new issue and put "_Synthesis in progress_" at the start of the title. You can also add further details in the title if you'd like, such as details about who is making these compounds. 
+1. Create a new issue and put "__Synthesis in progress__" at the start of the title. You can also add further details in the title if you'd like, such as details about who is making these compounds. 
 
 2. Tag it with the label "_Synthesis in progress_".
 
