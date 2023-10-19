@@ -1,3 +1,9 @@
+# Getting started
+
+Check out our guide on How to use GitHub if you've never made an issue before!
+
+# Sharing compounds you've already made 
+
 1. If you created an issue while your synthesis was in progress, simply modify that issue by changing the title from "Synthesis in progress" to "Synthesised compounds".
 
 2. Remove the label "Synthesis in progress" and instead tag it with the label "Synthesised compounds".
@@ -17,4 +23,7 @@
  
 7. If you are not able to edit the Wiki yourself, add the tag "Move to Wiki". If you are able to edit the Wiki, simply add your compounds to the [All compounds made to date](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/All-Compounds-Made-To-Date) page. 
 
+### Example
+
+<img width="700" src="https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/assets/78768991/4e492654-d171-4fa0-a81a-f4e3cc3279a7">
 
