@@ -1,6 +1,6 @@
 ### How to use this site 
 
-[[Target compounds]] 
+[[Suggested targets]] 
  
 [[Synthesis in progress]]
 
