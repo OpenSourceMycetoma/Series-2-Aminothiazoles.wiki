@@ -1,3 +1,7 @@
+# Getting started
+
+Check out our guide on How to use GitHub if you've never made an issue before!
+
 # Making suggestions 
 
 1. Create a new issue and put "Suggested targets" at the start of the title. You can also add further details in the title if you'd like.
@@ -10,11 +14,9 @@
 - a list of SMILES 
 - a ChemDraw file 
 
-*If you're unsure about how to upload files to GitHub, click here for our basic guide!*
-
 4. If applicable, tag other GitHub users who might be interested by using the @ function.
 
-<img width="918" alt="image" src="https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/assets/78768991/6e85df59-3c01-4f27-8c83-5c985a5e7ea6">
+<img width="700" src="https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/assets/78768991/c5f95bd1-6bcf-4020-b7f3-dfca7cc46ffb">
 
 
 # Looking for targets 
