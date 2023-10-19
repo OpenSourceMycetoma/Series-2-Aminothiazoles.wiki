@@ -4,9 +4,9 @@ Check out our guide on How to use GitHub if you've never made an issue before!
 
 # Sharing compounds you've already made 
 
-1. If you created an issue while your synthesis was in progress, simply modify that issue by changing the title from "_Synthesis in progress_" to "_Synthesised compounds_".
+1. If you created an issue while your synthesis was in progress, simply modify that issue by changing the title from "**Synthesis in progress**" to "**Synthesised compounds**".
 
-2. Remove the label "Synthesis in progress" and instead tag it with the label "_Synthesised compounds_".
+2. Remove the label "_Synthesis in progress_" and instead tag it with the label "_Synthesised compounds_".
 
 3. Provide some brief details on whether all the attempted compounds were successfully synthesised. If any other new compounds were synthesised, add an image of these compounds and their SMILES or a ChemDraw file. 
 
