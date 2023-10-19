@@ -25,5 +25,5 @@ Check out our guide on How to use GitHub if you've never made an issue before!
 
 ### Example
 
-<img width="700" src="https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/assets/78768991/4e492654-d171-4fa0-a81a-f4e3cc3279a7">
+<img width="800" src="https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/assets/78768991/4e492654-d171-4fa0-a81a-f4e3cc3279a7">
 
