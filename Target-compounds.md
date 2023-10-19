@@ -16,6 +16,8 @@ Check out our guide on How to use GitHub if you've never made an issue before!
 
 4. If applicable, tag other GitHub users who might be interested by using the @ function.
 
+### Example 
+
 <img width="700" src="https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/assets/78768991/c5f95bd1-6bcf-4020-b7f3-dfca7cc46ffb">
 
 
