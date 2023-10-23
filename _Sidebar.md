@@ -10,17 +10,17 @@
 
 ### Background
 
-[Series 2 Origin](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/Series-2-Origins)
+[Series 2 origin](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/Series-2-Origins)
 
 ### Synthetic Chemistry
 
-[Synthesis of Original Hit Compound](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/Synthesis-of-Original-Hit-Compound)
+[Synthesis of original hit compound](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/Synthesis-of-Original-Hit-Compound)
 
-[General Synthesis Route](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/General-Synthesis-Route)
+[General synthesis Route](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/General-Synthesis-Route)
 
 ### Results and progress
 
-[[Overall Summary]]
+[[Overall summary]]
 
 [[Structure-Activity Relationships ]]
 
@@ -28,4 +28,4 @@
 
 [Lab notebooks](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/ELNs)
 
-[Open Source Mycetoma Compound Master List](https://docs.google.com/spreadsheets/d/1YhK-3i2KwuVabo1GbZSgVjAUbavEICCMKi5v-EhNq80/edit#gid=954203120)
+[Open Source Mycetoma compound masterlist](https://docs.google.com/spreadsheets/d/1YhK-3i2KwuVabo1GbZSgVjAUbavEICCMKi5v-EhNq80/edit#gid=954203120)
