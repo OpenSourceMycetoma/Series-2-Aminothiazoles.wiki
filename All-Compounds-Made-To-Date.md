@@ -12,13 +12,13 @@ The compounds are divided across two figures. **Bromoketone alterations** shows 
 
 ## Thiourea alterations
 
-Download the image file below to see this more clearly. 
+Zoom in or download the image file below to see this more clearly. 
 
 ![2023-10-20 Thiourea alterations with potency](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/assets/78768991/4640e520-2734-4176-8429-06163bf554f1)
 
 ## Bromoketone alterations 
 
-Download the image file below to see this more clearly. 
+Zoom in or download the image file below to see this more clearly. 
 
 ![2023-10-24 Bromoketone alterations with potency](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/assets/78768991/1f58dc34-5cb6-4f54-bf74-565123834cca)
 
