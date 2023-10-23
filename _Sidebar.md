@@ -18,7 +18,7 @@
 
 [General Synthesis Route](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/General-Synthesis-Route)
 
-### Results and progerss
+### Results and progress
 
 [[Overall summary]]
 
