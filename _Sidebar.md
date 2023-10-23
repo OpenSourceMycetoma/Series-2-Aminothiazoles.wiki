@@ -18,15 +18,11 @@
 
 [General Synthesis Route](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/General-Synthesis-Route)
 
-### Structure-Activity Relationships
-
-[Compounds Evaluated To-Date](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/Compounds-Evaluated-To-Date)
-
-[Compounds Awaiting Evaluation](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/Compounds-Awaiting-Evaluation)
-
-### Compounds
+### Results and progerss
 
 [[Overall summary]]
+
+[[Structure-Activity Relationships ]]
 
 ### Sources of Data
 
