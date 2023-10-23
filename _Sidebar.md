@@ -26,7 +26,7 @@
 
 ### Compounds
 
-[[Summary: previously synthesised and currently being synthesised compounds]]
+[[Overall summary]]
 
 ### Sources of Data
 
