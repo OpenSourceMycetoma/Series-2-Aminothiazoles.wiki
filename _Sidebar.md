@@ -20,7 +20,7 @@
 
 ### Results and progress
 
-[[Overall summary]]
+[[Overall Summary]]
 
 [[Structure-Activity Relationships ]]
 
