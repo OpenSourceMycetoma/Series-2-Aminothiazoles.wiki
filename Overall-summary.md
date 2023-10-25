@@ -20,10 +20,11 @@ Zoom in or download the image file below to see this more clearly.
 
 Zoom in or download the image file below to see this more clearly. 
 
-![2023-10-24 Bromoketone alterations with potency](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/assets/78768991/c81f9d7f-6637-42a5-b002-3eaddaf28083)
+<img width="5981" alt="2023-10-24 Bromoketone alterations with potency" src="https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/assets/78768991/ed56e900-6e66-4b56-af05-bc8e04c80f90">
 
 ## ChemDraw and image files
 
 [2023-10-20 Thiourea alterations with potency.zip](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/files/13079848/2023-10-20.Thiourea.alterations.with.potency.zip)
 
-[2023-10-24 Bromoketone alterations with potency.zip](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/files/13079838/2023-10-24.Bromoketone.alterations.with.potency.zip)
+[2023-10-24 Bromoketone alterations with potency (2).zip](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/files/13162213/2023-10-24.Bromoketone.alterations.with.potency.2.zip)
+
