@@ -4,6 +4,6 @@
 
 [UCL Pharmacy MSc Drug Discovery Cohort 2023](https://uk-mynotebook.labarchives.com/share/UCL%2520MSc%2520DD%2520Group%2520Project%25202023/MC4wfDIyMTM4LzAvVHJlZU5vZGUvMzI3OTEyMzMyMnwwLjA=) shortened to https://tinyurl.com/UCL-MScDD-2023
 
-[Barker College](https://github.com/TheBreakingGoodProject/Barker-College
+[Barker College](https://github.com/TheBreakingGoodProject/Barker-College)
 
 [Klementine Burrell-Sander's ELN](https://github.com/KlementineJBS/USYD_PhD_ELN/wiki)
