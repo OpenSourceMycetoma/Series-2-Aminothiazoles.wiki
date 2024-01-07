@@ -1,3 +1,5 @@
+**Thiourea alterations updated 08/01/2024. Bromoketone alterations need to be updated with the structures from [UoY](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/issues/23) and [UCL](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/issues/18).**
+
 ## Understanding these figures 
 
 The structures of all the compounds that have been made so far for Series 2 are shown in **black**. Any compounds that are currently being synthesised are shown in **blue**. 
@@ -14,7 +16,7 @@ The compounds are divided across two figures. **Bromoketone alterations** shows 
 
 Zoom in or download the image file below to see this more clearly. 
 
-![2023-10-20 Thiourea alterations with potency](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/assets/78768991/fe8dbc6f-4814-46c6-83ee-66a765682245)
+![2024-08-01 Thiourea alterations with potency](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/assets/78768991/5c592891-7456-4634-829b-cafa6c1c89c7)
 
 ## Bromoketone alterations 
 
@@ -24,7 +26,7 @@ Zoom in or download the image file below to see this more clearly.
 
 ## ChemDraw and image files
 
-[2023-10-20 Thiourea alterations with potency.zip](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/files/13079848/2023-10-20.Thiourea.alterations.with.potency.zip)
+[2024-08-01 Thiourea alterations with potency.zip](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/files/13855310/2024-08-01.Thiourea.alterations.with.potency.zip)
 
 [2023-10-24 Bromoketone alterations with potency (2).zip](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/files/13162213/2023-10-24.Bromoketone.alterations.with.potency.2.zip)
 
