@@ -27,4 +27,5 @@ Zoom in or download the image file below to see this more clearly.
 ## ChemDraw and image files
 
 [2024-01-08 Bromoketone alterations with potency.zip](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/files/13855588/2024-01-08.Bromoketone.alterations.with.potency.zip)
+
 [2024-08-01 Thiourea alterations with potency (2).zip](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/files/13855591/2024-08-01.Thiourea.alterations.with.potency.2.zip)
