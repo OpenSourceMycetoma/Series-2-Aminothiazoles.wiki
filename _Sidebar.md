@@ -24,6 +24,8 @@
 
 [[Structure-Activity Relationships ]]
 
+[[In vivo results]]
+
 ### Mechanism of Action (MoA)
 
 [[Clues to MoA from Literature]]
