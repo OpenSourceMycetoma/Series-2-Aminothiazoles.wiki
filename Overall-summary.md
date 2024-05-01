@@ -1,4 +1,4 @@
-**Updated 08.01.24**
+**Updated 01.05.24**
 
 ## Understanding these figures 
 
@@ -16,16 +16,19 @@ The compounds are divided across two figures. **Bromoketone alterations** shows 
 
 Zoom in or download the image file below to see this more clearly. 
 
-![2024-08-01 Thiourea alterations with potency](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/assets/78768991/cb3a5c21-e9cc-478f-8fa4-2755363a88ea)
+![2024-05-01 Thiourea alterations with potency](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/assets/78768991/84e4e1d3-997f-42b2-be61-ec24f53e84a9)
+
 
 ## Bromoketone alterations 
 
 Zoom in or download the image file below to see this more clearly. 
 
-<img width="5981" alt="2024-01-08 Bromoketone alterations with potency" src="https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/assets/78768991/def9bdbd-139e-4e6a-a13b-c787ae1198e9">
+<img width="5981" alt="2024-05-01 Bromoketone alterations with potency" src="https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/assets/78768991/4f643162-a7cd-4761-bab8-ff052051b167">
+
 
 ## ChemDraw and image files
 
-[2024-01-08 Bromoketone alterations with potency.zip](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/files/13855588/2024-01-08.Bromoketone.alterations.with.potency.zip)
+[2024-05-01 Bromoketone alterations with potency.zip](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/files/15172909/2024-05-01.Bromoketone.alterations.with.potency.zip)
 
-[2024-08-01 Thiourea alterations with potency (2).zip](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/files/13855591/2024-08-01.Thiourea.alterations.with.potency.2.zip)
+[2024-05-01 Thiourea alterations with potency.zip](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/files/15172910/2024-05-01.Thiourea.alterations.with.potency.zip)
+
