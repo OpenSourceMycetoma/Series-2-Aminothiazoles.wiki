@@ -2,10 +2,6 @@
 - changed colour scheme so that greyed-out compounds represent desirable compounds 
 - **interesting result** - MYOS605, which has a pyridine ring with no substitutions, had poor in vitro activity: percentage growth of M. mycetomatis at  25μΜ: 153.1 ± 100.7
 
-<!--EndFragment-->
-</body>
-</html>
-
 ## Understanding these figures 
 
 The structures of all the compounds that have been made so far for Series 2 are shown in **black**. Any compounds that are currently being synthesised are shown in **blue**. 
