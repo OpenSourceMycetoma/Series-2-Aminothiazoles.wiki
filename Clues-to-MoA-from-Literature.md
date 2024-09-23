@@ -12,5 +12,5 @@
 2) Histone deacetylase may be another target. HDAC inhibitors have been shown to act in synergy with azole antifungal drugs. This is a zinc containing enzyme and inhibitors usually have a metal chelating moiety such as hydroxamate on their structure, but some papers suggest that aminothiazoles may also chelate metals. (Clinical Pharmacology and Therapeutics (1993) 54, 473–475; doi:[10.1038/clpt.1993.178](https://doi.org/10.1038/clpt.1993.178); ACS Omega 2021, 6, 33085−33099)
 
 Update from the MSc projects at UCL:
-Three target enzymes were tested against selected aminothiazole analogues, these are HDAC, 20S proteasome and PI3K enzymes. Of these, it may be worht further exploring HDAC and PI3K. More details are in the document below.
+Three target enzymes were tested against selected aminothiazole analogues, these are HDAC, 20S proteasome and PI3K enzymes. Of these, it may be worth further exploring HDAC and PI3K. More details are in the document below.
 [Group project_summary of findings.pptx](https://github.com/user-attachments/files/17101100/Group.project_summary.of.findings.pptx)
