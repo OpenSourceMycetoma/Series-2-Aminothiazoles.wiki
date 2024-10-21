@@ -1,7 +1,7 @@
 **Updated 11.10.24**
 - added results for USyd compounds made in Sep 2022 - June 2024
 - added preliminary results for Uni of York and UCL compounds received at Erasmus in Aug/Sep 2024
-- **Overall summary:** While 2 of the dichloro compounds had reasonably low MICs (4 uM) they weren't as successful as hoped. The bromo compounds 771 and 772 continued the trend where substituents that are para/meta to the pyridine N are well tolerated, but bromine had a higher MIC than its chlorine counterparts. MYOS420 was found to have a high MIC, as predicted, confirming that the N/pyridine ring is necessary for good activity. For the unsubstituted pyridine ring, MYOS605 results are not yet confirmed but appear to be reasonably low (2.0 uM) - this is an interesting result given that we have focused on substituents so much to date. New work should focus on altering linkers (i.e. amine swapped for amide, urea) and the thiazole core (i.e. try oxazoles).
+- **Overall summary:** While 2 of the dichloro compounds had reasonably low IC50s (3 uM) they weren't as successful as hoped. The bromo compounds 771 and 772 continued the trend where substituents that are para/meta to the pyridine N are well tolerated, but bromine had a higher MIC (IC50 not yet determined) than its chlorine counterparts. MYOS420 was found to have a high MIC (IC50 not yet determined), as predicted, confirming that the N/pyridine ring is necessary for good activity. For the unsubstituted pyridine ring, MYOS605 results are not yet confirmed but appear to be reasonably low (MIC = 2.0 uM) - this is an interesting result given that we have focused on substituents so much to date. New work should focus on altering linkers (i.e. amine swapped for amide, urea) and the thiazole core (i.e. try oxazoles).
 
 ## Understanding these figures 
 
@@ -19,16 +19,15 @@ The compounds are divided across two figures. **Bromoketone alterations** shows 
 
 Zoom in or download the image file below to see this more clearly. 
 
-![2024-10-11 Thiourea alterations with potency](https://github.com/user-attachments/assets/4257219f-a8dc-47b0-ae2b-d23245aa4bbb)
+![2024-10-11 Thiourea alterations with potency](https://github.com/user-attachments/assets/085b7214-ad9b-4526-84f3-b69c72d3036d)
 
 ## Bromoketone alterations 
 
 Zoom in or download the image file below to see this more clearly. 
 
-<img width="5981" alt="2024-10-11 Bromoketone alterations with potency" src="https://github.com/user-attachments/assets/c459997a-d2ca-457b-bbc1-5b18e70917e7">
+<img width="5981" alt="2024-10-11 Bromoketone alterations with potency" src="https://github.com/user-attachments/assets/03a3bd95-d941-4b24-9d9e-62581c825cce">
+
 
 ## ChemDraw and image files
 
-[2024-10-11 Bromoketone alterations with potency.zip](https://github.com/user-attachments/files/17339468/2024-10-11.Bromoketone.alterations.with.potency.zip)
-
-[2024-10-11 Thiourea alterations with potency.zip](https://github.com/user-attachments/files/17339470/2024-10-11.Thiourea.alterations.with.potency.zip)
+[2024-10-11 IC50 SAR 2-aminothiazoles.zip](https://github.com/user-attachments/files/17462700/2024-10-11.IC50.SAR.2-aminothiazoles.zip)
