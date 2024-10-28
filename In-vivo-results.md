@@ -1,3 +1,6 @@
+## Visual overview
+
+![Series 2 - in vivo results October 2024](https://github.com/user-attachments/assets/6b7857fa-20cc-4021-bccb-3f3b608d8f15)
 
 ## Toxicity screening 
 
