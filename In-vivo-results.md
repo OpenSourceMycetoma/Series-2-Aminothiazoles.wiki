@@ -25,9 +25,9 @@ Overview of work [here](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/234
 
 ### Compounds from UCL and Uni of York, August 2024
 
-**MYOS605, 771 an 772**
+**MYOS605, 771 and 772**
 
-![605 + 771 + 772](https://github.com/user-attachments/assets/8e06eb91-c07b-4e2b-90bd-0eb143ed3288)
+<img width="500" src="https://github.com/user-attachments/assets/8e06eb91-c07b-4e2b-90bd-0eb143ed3288">
 
 | Compound | p value* | Significance? | 
 | - | - | - | 
