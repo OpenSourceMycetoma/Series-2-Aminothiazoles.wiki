@@ -5,11 +5,11 @@ Overview of work [here](https://github.com/KlementineJBS/USYD_PhD_ELN/issues/234
 
 ### Compounds from USyd, June 2024
 
-MYOS423, 432, 617, 619, 726, 727 and 731
+**MYOS423, 432, 617, 619, 726, 727 and 731**
 
-<img width="400" src="https://github.com/user-attachments/assets/a35b62d7-3966-40e9-9613-6cc12e778a50">
-<img width="400" src="https://github.com/user-attachments/assets/eb5edd4c-8228-429a-ac66-965477998e21">
-<img width="400" src="https://github.com/user-attachments/assets/5596d97a-9e2c-4513-9c5a-17315f749fca">
+<img width="500" src="https://github.com/user-attachments/assets/a35b62d7-3966-40e9-9613-6cc12e778a50">
+<img width="500" src="https://github.com/user-attachments/assets/eb5edd4c-8228-429a-ac66-965477998e21">
+<img width="500" src="https://github.com/user-attachments/assets/5596d97a-9e2c-4513-9c5a-17315f749fca">
 
 | Compound | p value | Significance? | Toxicity |
 | - | - | - | - |
@@ -65,6 +65,6 @@ Using results from VIV9 and 10 only.
 
 Using results from VIV6 only. 
 
-![VIV6 731](https://github.com/user-attachments/assets/ffb328b5-0f5c-4c86-ade8-b0d1a327e23d)
+<img width="500" src="https://github.com/user-attachments/assets/ffb328b5-0f5c-4c86-ade8-b0d1a327e23d">
 
 [In vivo results 28-10-24.zip](https://github.com/user-attachments/files/17542874/In.vivo.results.28-10-24.zip)
