@@ -2,6 +2,9 @@
 - added work-in-progress molecules from Uni of York and Whitgift
 - rearranged somewhat
 
+**Updated 26.11.24**
+- added IC50 results for MYOS771 and 772
+
 ## Understanding these figures 
 
 The structures of all the compounds that have been made so far for Series 2 are shown in **black**. Any compounds that are currently being synthesised are shown in **blue**. 
@@ -18,7 +21,7 @@ The compounds are divided across two figures. **Bromoketone alterations** shows 
 
 Zoom in or download the image file below to see this more clearly. 
 
-<img width="6368" alt="2024-11-25 Thiourea alterations with potency" src="https://github.com/user-attachments/assets/d83a44cf-23ef-47a6-b3ee-6cb2c4b7f916">
+<img width="6368" alt="2024-11-26 Thiourea alterations with IC50" src="https://github.com/user-attachments/assets/ff520fc0-1857-42a7-88e0-f1d337616b85">
 
 
 ## Bromoketone alterations 
@@ -30,4 +33,5 @@ Zoom in or download the image file below to see this more clearly.
 
 ## ChemDraw and image files
 
-[2024-10-11 IC50 SAR 2-aminothiazoles.zip](https://github.com/user-attachments/files/17462700/2024-10-11.IC50.SAR.2-aminothiazoles.zip)
+[2024-11-26 IC50 SAR 2-aminothiazoles.zip](https://github.com/user-attachments/files/17922207/2024-11-26.IC50.SAR.2-aminothiazoles.zip)
+
