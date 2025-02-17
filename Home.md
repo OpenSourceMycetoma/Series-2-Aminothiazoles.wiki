@@ -14,13 +14,12 @@ Click [here](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/
 
 Where possible, please follow our recommended orientation for molecular structures. This structure is as follows:
 
-- the *bromoketone-derived* portion of the molecule on the left-hand side, with the 2-pyridyl N (if present) at the **bottom** of the ring
-- the *thiourea-derived* portion of the molecule on the right-hand side, with the 2-pyridyl N (if present) at the **top** of the ring
+- the C-4 or *bromoketone-derived* portion of the molecule on the left-hand side, with the 2-pyridyl N (if present) at the **bottom** of the ring
+- the C-2 or *thiourea-derived* portion of the molecule on the right-hand side, with the 2-pyridyl N (if present) at the **top** of the ring
 - the N of the thiazole is at the **top** of the ring 
 
 <p align="center">
-<img width="500" src="https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/assets/78768991/78739c4c-95dd-4002-8170-5bd975e26350">
-<\p>
+<img width="500" src="https://github.com/user-attachments/assets/efee0b23-d6bd-4706-a019-b91104e99046">
 
 This makes it a lot easier to compare molecules. 
 
