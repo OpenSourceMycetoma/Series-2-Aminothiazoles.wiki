@@ -1,9 +1,7 @@
-**Updated 25.11.24**
-- added work-in-progress molecules from Uni of York and Whitgift
-- rearranged somewhat
-
-**Updated 26.11.24**
-- added IC50 results for MYOS771 and 772
+**Updated 03.06.2025
+- Added data for compounds from USYD SSP 2024 and Uni of York (MYOS773,774, 777, 785, 786, 787, 788)
+- added newly made compounds from USYD sent for testing (MYOS792 - 798)
+- started using > 100, > 25, > 16 uM instead of just nil / > 16 uM (haven't updated historical results)
 
 ## Understanding these figures 
 
@@ -21,7 +19,7 @@ The compounds are divided across two figures. **Bromoketone alterations** shows 
 
 Zoom in or download the image file below to see this more clearly. 
 
-<img width="6368" alt="2024-11-26 Thiourea alterations with IC50" src="https://github.com/user-attachments/assets/ff520fc0-1857-42a7-88e0-f1d337616b85">
+<img width="6368" alt="2025-06-03 Thiourea alterations with IC50" src="https://github.com/user-attachments/assets/5cf724dd-a696-4149-bb95-13aa972c995c">
 
 
 ## Bromoketone alterations 
@@ -33,5 +31,6 @@ Zoom in or download the image file below to see this more clearly.
 
 ## ChemDraw and image files
 
-[2024-11-26 IC50 SAR 2-aminothiazoles.zip](https://github.com/user-attachments/files/17922207/2024-11-26.IC50.SAR.2-aminothiazoles.zip)
+
+[2025-06-03 All SAR charts 2-aminothiazoles.zip](https://github.com/user-attachments/files/20564946/2025-06-03.All.SAR.charts.2-aminothiazoles.zip)
 
