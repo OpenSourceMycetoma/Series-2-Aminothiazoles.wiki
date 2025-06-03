@@ -1,4 +1,4 @@
-**Updated 03.06.2025
+**Updated 03.06.2025**
 - Added data for compounds from USYD SSP 2024 and Uni of York (MYOS773,774, 777, 785, 786, 787, 788)
 - added newly made compounds from USYD sent for testing (MYOS792 - 798)
 - started using > 100, > 25, > 16 uM instead of just nil / > 16 uM (haven't updated historical results)
