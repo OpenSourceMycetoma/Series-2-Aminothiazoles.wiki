@@ -1,5 +1,5 @@
-**Updated 30.06.2025**
-- Added data for compounds made by Klementine and 2024 SSP class (MYOS775, 777, 793, 794, 795, 796, 797, 798)
+**Updated 28.07.2025**
+- Added IC50 data and high/low testing results for compounds made by KBS and SSP 2024
 
 ## Understanding these figures 
 
@@ -13,21 +13,26 @@ The compounds are divided across two figures. **Bromoketone alterations** shows 
 
 **Remember, if you want to check if a compound has already been synthesised/is currently being synthesised, you can search for its SMILES code in the [masterlist](https://docs.google.com/spreadsheets/d/1YhK-3i2KwuVabo1GbZSgVjAUbavEICCMKi5v-EhNq80/edit#gid=954203120)!
 
+## Condensed version 
+
+<img width="5000" alt="2025-07-28 Aminothiazole SAR chart condensed" src="https://github.com/user-attachments/assets/10b1635c-5b8f-43dd-8867-f7af9f3c05f9" />
+
 ## Thiourea alterations
 
 Zoom in or download the image file below to see this more clearly. 
 
-![2025-06-30 Thiourea alterations with IC50](https://github.com/user-attachments/assets/abec81b7-616a-452c-b068-cb7a3f36a470)
-
+<img width="5000" alt="2025-07-28 Thiourea alterations with IC50" src="https://github.com/user-attachments/assets/89c44610-6398-429a-9afd-733fee8981c7" />
 
 ## Bromoketone alterations 
 
 Zoom in or download the image file below to see this more clearly. 
 
-<img width="5981" alt="2024-10-11 Bromoketone alterations with potency" src="https://github.com/user-attachments/assets/03a3bd95-d941-4b24-9d9e-62581c825cce">
+<img width="5000" alt="2025-02-06 Bromoketone alterations with potency" src="https://github.com/user-attachments/assets/6405ded9-2bd5-4718-86ec-cd0722d81f1c" />
+
 
 
 ## ChemDraw and image files
 
-[2025-06-30 All SAR charts 2-aminothiazoles.zip](https://github.com/user-attachments/files/20971327/2025-06-30.All.SAR.charts.2-aminothiazoles.zip)
+
+[2025-07-28 All SAR charts 2-aminothiazoles.zip](https://github.com/user-attachments/files/21462419/2025-07-28.All.SAR.charts.2-aminothiazoles.zip)
 
