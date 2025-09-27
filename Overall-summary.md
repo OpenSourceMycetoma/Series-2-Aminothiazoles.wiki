@@ -1,5 +1,5 @@
-**Updated 28.07.2025**
-- Added IC50 data and high/low testing results for compounds made by KBS and SSP 2024
+**Updated 27.09.2025**
+- Added high/low testing results for compounds MYOS776, 779, 792, 816. 
 
 ## Understanding these figures 
 
@@ -15,24 +15,26 @@ The compounds are divided across two figures. **Bromoketone alterations** shows 
 
 ## Condensed version 
 
-<img width="5000" alt="2025-07-28 Aminothiazole SAR chart condensed" src="https://github.com/user-attachments/assets/10b1635c-5b8f-43dd-8867-f7af9f3c05f9" />
+<img width="5000" alt="2025-09-27 Aminothiazole SAR chart condensed" src="https://github.com/user-attachments/assets/97fe29a2-d111-4352-a42d-546f8bfe9ea2" />
+
 
 ## Thiourea alterations
 
 Zoom in or download the image file below to see this more clearly. 
 
-<img width="5000" alt="2025-07-28 Thiourea alterations with IC50" src="https://github.com/user-attachments/assets/89c44610-6398-429a-9afd-733fee8981c7" />
+<img width="5000" alt="2025-09-23 Thiourea alterations with IC50" src="https://github.com/user-attachments/assets/77ea8fde-04f1-48a8-83ab-a19d178ead4f" />
 
 ## Bromoketone alterations 
 
 Zoom in or download the image file below to see this more clearly. 
 
-<img width="5000" alt="2025-02-06 Bromoketone alterations with potency" src="https://github.com/user-attachments/assets/6405ded9-2bd5-4718-86ec-cd0722d81f1c" />
-
+<img width="5000" alt="2025-09-23 Bromoketone alterations with potency" src="https://github.com/user-attachments/assets/c8bdc235-cfd7-46fd-9a6f-9890636d743b" />
 
 
 ## ChemDraw and image files
 
+[2025-09-27 All SAR charts 2-aminothiazoles.zip](https://github.com/user-attachments/files/22569920/2025-09-27.All.SAR.charts.2-aminothiazoles.zip)
 
-[2025-07-28 All SAR charts 2-aminothiazoles.zip](https://github.com/user-attachments/files/21462419/2025-07-28.All.SAR.charts.2-aminothiazoles.zip)
+
+
 
