@@ -1,4 +1,4 @@
-**Updated 06.01.2026*
+**Updated 06.01.2026**
 - Added structures of new compounds sent for testing to Condensed chart (MYOS876, 877, 901-906)
 
 ## Understanding these figures 
