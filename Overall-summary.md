@@ -1,5 +1,5 @@
-**Updated 27.09.2025**
-- Added high/low testing results for compounds MYOS776, 779, 792, 816. 
+**Updated 06.01.2026*
+- Added structures of new compounds sent for testing to Condensed chart (MYOS876, 877, 901-906)
 
 ## Understanding these figures 
 
@@ -15,8 +15,7 @@ The compounds are divided across two figures. **Bromoketone alterations** shows 
 
 ## Condensed version 
 
-<img width="5000" alt="2025-09-27 Aminothiazole SAR chart condensed" src="https://github.com/user-attachments/assets/97fe29a2-d111-4352-a42d-546f8bfe9ea2" />
-
+<img width="5000" alt="2026-01-06 condensed SAR results" src="https://github.com/user-attachments/assets/72fa7c77-b274-42ca-99d9-f062a30a616f">
 
 ## Thiourea alterations
 
